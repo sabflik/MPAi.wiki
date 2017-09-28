@@ -1,4 +1,3 @@
-# Future Work
 * Improve accuracy of the speech recogniser
 * Test pronunciation of full sentences
 * Take gamification further

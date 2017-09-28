@@ -3,6 +3,6 @@
 * Test pronunciation of full sentences
 * Take gamification further
 * Other features of MPAi
-# Known Issues
 * Support for Apple devices
-* SSL certificate
+* SSL certificate is self-signed
+* [Known Issues](https://github.com/sabflik/MPAi/issues)

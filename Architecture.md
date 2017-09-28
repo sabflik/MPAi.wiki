@@ -8,13 +8,13 @@ This solution is currently compatible with the following browsers:
 * Chrome for Android
 
 # Server
-The website is hosted on a Windows Server 2012 R2 at the University of Auckland.
+The website is hosted on a Windows Server 2012 R2 at the University of Auckland. It can be accessed via Remote Desktop Connection at the address the website can be accessed at.
 
 ## HTK Engine
-The speech analyser is a Hidden Markov Model engine that was trained on a set of over 4,500 recordings.
+The speech analyser is an HTK-based Hidden Markov Model engine that was trained on a set of over 4,500 recordings.
 
 ## SQLite Database
-The database contains the following entities:
+The database stores the following entities in an SQLite database:
 * User
 * Score
 * Word

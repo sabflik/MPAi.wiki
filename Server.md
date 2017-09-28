@@ -1,4 +1,3 @@
-## Server
 * The University of Auckland server can be accessed from anywhere within the University network. This can be done using Remote Desktop Connection, and the website address. If you are unable to access the server, contact IT services and request access.
 * The website is hosted through IIS 8 and the website code is stored in the C:\Users\Public\Documents\Updated MPAi directory. IIS 8 can be accessed as a feature through the Server Manager. 
 * Through the IIS Manager, the website can be managed as any other website. It is advised that future developers have some experience with this software - learning how to use it was a significant challenge during this project.

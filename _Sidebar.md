@@ -1,6 +1,7 @@
 ### [[Home]]
 
-### [[Developers' Guide]]
+### Developers' Guide
+* [[Server]]
 * [[Model Training]]
 * [[Libraries and Frameworks]]
 

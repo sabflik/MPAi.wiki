@@ -16,3 +16,6 @@ This plugin is used by the VideoJS player in the Speak module to record audio bl
 
 ## [ChartJS](http://www.chartjs.org/)
 ChartJS provides a simple way of creating responsive graphs with animations. Charts are rendered inside HTML canvas elements. It offers a selection of a range of different graphs, of which the doughnut and timescale graphs are used in the application's scoreboard. 
+
+## [SQLite](https://www.sqlite.org/)
+SQLite is used to store the data for MPAi. It is entirely self-contained, and interfaces well with C#, as well as allowing queries to be made in pure SQL, allowing for easier development. It stores the data into an SQLite file on the server, which can be managed like any other file.
